@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scienze 2ª Media: Alla scoperta della Chimica</title>
+  <!-- Collegamento al foglio di stile esterno -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- INTESTAZIONE DELLA LEZIONE -->
+  <header>
+    <div class="contenitore">
+      <span class="etichetta">Scienze • Classe 2ª Media</span>
+      <h1>🧪 Alla scoperta della Chimica</h1>
+      <p class="introduzione">
+        Tutto ciò che tocchi, respiri e mangi è fatto di materia. La chimica studia come è costruita la materia e come si trasforma quando le sostanze interagiscono tra loro.
+      </p>
+    </div>
+  </header>
+
+  <main class="contenitore">
+
+    <section class="scheda">
+      <h2>🎉 Pronti a giocare?</h2>
+      <p>Ripassa la chimica con tutta la classe: scegli un gioco e sfida l'altra squadra!</p>
+      <a class="pulsante" href="giochi.html" style="display: inline-block; text-decoration: none;">Apri Party games</a>
+    </section>
+
+    <!-- SEZIONE 1 -->
+    <section class="scheda">
+      <h2>1. Atomi e Molecole: i mattoni del mondo</h2>
+      <p>
+        Immagina la materia come una gigantesca costruzione fatta di mattoncini invisibili. I mattoncini più piccoli e fondamentali si chiamano <strong>atomi</strong>.
+      </p>
+      <p>
+        Quando due o più atomi si uniscono insieme, formano una <strong>molecola</strong>. Esistono oltre 100 tipi diversi di atomi (chiamati <em>elementi</em>), raccolti nella <strong>Tavola Periodica</strong>.
+      </p>
+      <div class="esempio">
+        <strong>💡 Esempio:</strong> Una molecola d'acqua (H₂O) è formata da 2 atomi di idrogeno (H) legati a 1 atomo di ossigeno (O).
+      </div>
+    </section>
+
+    <!-- SEZIONE 2 -->
+    <section class="scheda">
+      <h2>2. Sostanze pure e Miscugli</h2>
+      <p>
+        Una <strong>sostanza pura</strong> è formata da un solo tipo di molecola o di atomo. Un <strong>miscuglio</strong>, invece, è l'unione fisica di due o più sostanze diverse.
+      </p>
+      <ul>
+        <li><strong>Miscuglio omogeneo (soluzione):</strong> i componenti non si distinguono più nemmeno al microscopio.</li>
+        <li><strong>Miscuglio eterogeneo:</strong> i diversi ingredienti restano ben visibili.</li>
+      </ul>
+      <div class="esempio">
+        <strong>💡 Esempio:</strong> L'acqua distillata è una sostanza pura. Acqua e sale mescolati insieme formano una <em>soluzione</em> (omogenea). Acqua e olio restano separati e formano un <em>miscuglio eterogeneo</em>.
+      </div>
+    </section>
+
+    <!-- SEZIONE 3 -->
+    <section class="scheda">
+      <h2>3. Trasformazioni Fisiche e Reazioni Chimiche</h2>
+      <p>
+        In una <strong>trasformazione fisica</strong> la materia cambia aspetto, ma le sue molecole restano identiche. In una <strong>reazione chimica</strong>, invece, gli atomi si riorganizzano e nascono sostanze completamente nuove.
+      </p>
+      <p>
+        In ogni reazione chimica i materiali di partenza si chiamano <strong>reagenti</strong> e quelli finali si chiamano <strong>prodotti</strong>. Secondo la <em>Legge di Lavoisier</em>, durante una reazione nulla si crea e nulla si distrugge: il peso totale non cambia!
+      </p>
+      <div class="esempio">
+        <strong>💡 Esempio:</strong> Se sciogli un cubetto di ghiaccio hai acqua liquida (trasformazione fisica). Se bruci un pezzo di legno ottieni cenere e fumo (reazione chimica).
+      </div>
+    </section>
+
+    <!-- SEZIONE 4 -->
+    <section class="scheda">
+      <h2>4. Acidi, Basi e la scala del pH</h2>
+      <p>
+        Le sostanze sciolte in acqua possono avere un carattere <strong>acido</strong>, <strong>neutro</strong> o <strong>basico</strong>. Per misurare questa caratteristica si usa la scala del <strong>pH</strong>, che va da 0 a 14.
+      </p>
+      <ul>
+        <li><strong>pH inferiore a 7:</strong> sostanza acida (ha un sapore aspro).</li>
+        <li><strong>pH uguale a 7:</strong> sostanza neutra.</li>
+        <li><strong>pH superiore a 7:</strong> sostanza basica o alcalina (al tatto risulta scivolosa come il sapone).</li>
+      </ul>
+      <div class="esempio">
+        <strong>💡 Esempio:</strong> Il succo di limone ha pH 2 (acido), l'acqua pura ha pH 7 (neutra), il bicarbonato di sodio ha pH 9 (basico).
+      </div>
+    </section>
+
+    <!-- ESERCIZIO PRATICO CON SOLUZIONE A COMPARSA -->
+    <section class="scheda scheda-esercizio">
+      <h2>✍️ Mettiti alla prova: Riconosci la trasformazione</h2>
+      <p>Leggi questi 4 fenomeni di ogni giorno e decidi se si tratta di una <strong>trasformazione fisica</strong> o di una <strong>reazione chimica</strong>:</p>
+      <ol>
+        <li>Il ferro di un cancello lasciato sotto la pioggia fa la ruggine.</li>
+        <li>Tagli un foglio di carta in tanti coriandoli.</li>
+        <li>L'acqua bolle nella pentola e diventa vapore acqueo.</li>
+        <li>Mescoli aceto e bicarbonato e vedi formarsi tante bollicine di gas.</li>
+      </ol>
+
+      <button id="btn-soluzione" class="pulsante" onclick="mostraNascondiSoluzione()">
+        Mostra la soluzione
+      </button>
+
+      <!-- Box nascosto inizialmente tramite CSS -->
+      <div id="box-soluzione" class="soluzione-nascosta">
+        <h3>✅ Soluzione dell'esercizio:</h3>
+        <ul>
+          <li><strong>1. Reazione chimica:</strong> il ferro reagisce con l'ossigeno e l'acqua formando una nuova sostanza (la ruggine).</li>
+          <li><strong>2. Trasformazione fisica:</strong> cambiano forma e dimensioni, ma resta sempre carta.</li>
+          <li><strong>3. Trasformazione fisica:</strong> è solo un passaggio di stato (da liquido a gas), le molecole sono sempre H₂O.</li>
+          <li><strong>4. Reazione chimica:</strong> i due reagenti producono un gas nuovo (anidride carbonica).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- QUIZ A SCELTA MULTIPLA -->
+    <section class="scheda scheda-quiz">
+      <h2>🎯 Quiz veloce di verifica</h2>
+      <p>Scegli la risposta corretta per ciascuna domanda e poi calcola il tuo punteggio!</p>
+
+      <form id="form-quiz">
+        <!-- Domanda 1 -->
+        <div class="domanda">
+          <p><strong>1. Qual è la particella più piccola che costituisce un elemento chimico?</strong></p>
+          <label><input type="radio" name="q1" value="a"> La molecola</label>
+          <label><input type="radio" name="q1" value="b"> L'atomo</label>
+          <label><input type="radio" name="q1" value="c"> La soluzione</label>
+        </div>
+
+        <!-- Domanda 2 -->
+        <div class="domanda">
+          <p><strong>2. L'acqua del rubinetto con un cucchiaino di zucchero ben sciolto è:</strong></p>
+          <label><input type="radio" name="q2" value="a"> Un miscuglio eterogeneo</label>
+          <label><input type="radio" name="q2" value="b"> Una sostanza pura</label>
+          <label><input type="radio" name="q2" value="c"> Una soluzione (miscuglio omogeneo)</label>
+        </div>
+
+        <!-- Domanda 3 -->
+        <div class="domanda">
+          <p><strong>3. In una reazione chimica, come si chiamano le sostanze di partenza?</strong></p>
+          <label><input type="radio" name="q3" value="a"> Reagenti</label>
+          <label><input type="radio" name="q3" value="b"> Prodotti</label>
+          <label><input type="radio" name="q3" value="c"> Solventi</label>
+        </div>
+
+        <!-- Domanda 4 -->
+        <div class="domanda">
+          <p><strong>4. Una sostanza con pH uguale a 3 è:</strong></p>
+          <label><input type="radio" name="q4" value="a"> Basica</label>
+          <label><input type="radio" name="q4" value="b"> Neutra</label>
+          <label><input type="radio" name="q4" value="c"> Acida</label>
+        </div>
+
+        <!-- Domanda 5 -->
+        <div class="domanda">
+          <p><strong>5. Cosa afferma la Legge di conservazione della massa di Lavoisier?</strong></p>
+          <label><input type="radio" name="q5" value="a"> In una reazione chimica la massa totale aumenta sempre</label>
+          <label><input type="radio" name="q5" value="b"> In una reazione chimica la massa dei reagenti è uguale a quella dei prodotti</label>
+          <label><input type="radio" name="q5" value="c"> Gli atomi spariscono quando bruciano</label>
+        </div>
+
+        <button type="button" class="pulsante pulsante-accento" onclick="calcolaPunteggio()">
+          Controlla le risposte
+        </button>
+      </form>
+
+      <!-- Area dove apparirà il risultato del quiz -->
+      <div id="risultato-quiz" class="risultato-quiz"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Materiale didattico di Scienze • Classe 2ª Media</p>
+  </footer>
+
+  <!-- Collegamento al file con le 20 parole chiave per i prossimi giochi -->
+  <script src="parole.js"></script>
+
+  <!-- Script interno per gestire l'esercizio e il quiz -->
+  <script>
+    // Funzione per mostrare o nascondere la soluzione dell'esercizio
+    function mostraNascondiSoluzione() {
+      const box = document.getElementById("box-soluzione");
+      const bottone = document.getElementById("btn-soluzione");
+
+      if (box.style.display === "block") {
+        box.style.display = "none";
+        bottone.textContent = "Mostra la soluzione";
+      } else {
+        box.style.display = "block";
+        bottone.textContent = "Nascondi la soluzione";
+      }
+    }
+
+    // Funzione per correggere il quiz e mostrare il punteggio
+    function calcolaPunteggio() {
+      // Risposte corrette per le 5 domande
+      const risposteCorrette = {
+        q1: "b",
+        q2: "c",
+        q3: "a",
+        q4: "c",
+        q5: "b"
+      };
+
+      let punteggio = 0;
+      const totaleDomande = 5;
+      const form = document.getElementById("form-quiz");
+      const boxRisultato = document.getElementById("risultato-quiz");
+
+      // Controlliamo ogni domanda
+      for (let domanda in risposteCorrette) {
+        const rispostaUtente = form.elements[domanda].value;
+        if (rispostaUtente === risposteCorrette[domanda]) {
+          punteggio++;
+        }
+      }
+
+      // Messaggio personalizzato in base al risultato
+      let messaggio = "";
+      if (punteggio === 5) {
+        messaggio = "🌟 Eccellente! Hai risposto correttamente a tutte le domande!";
+      } else if (punteggio >= 3) {
+        messaggio = "👍 Buon lavoro! Hai capito i concetti principali, ripassa gli errori.";
+      } else {
+        messaggio = "📚 Rileggi con calma le schede qui sopra e riprova il quiz!";
+      }
+
+      boxRisultato.style.display = "block";
+      boxRisultato.innerHTML = `<strong>Hai totalizzato ${punteggio} su ${totaleDomande} punti!</strong><br>${messaggio}`;
+    }
+  </script>
+
+</body>
+</html>
